@@ -2,11 +2,11 @@ import streamlit as st
 import pandas as pd
 
 # Local module imports (all .py files are in the same repo folder)
-from core.validation import validate_and_clean
-from core.peer_groups import assign_peer_groups
-from core.modeling_gap import adjusted_gap_ols
-from core.modeling_outliers import score_outliers
-from core.reporting import gap_summary_table, outlier_budget
+from validation import validate_and_clean
+from peer_groups import assign_peer_groups
+from modeling_gap import adjusted_gap_ols
+from modeling_outliers import score_outliers
+from reporting import gap_summary_table, outlier_budget
 
 
 # ----------------------------
